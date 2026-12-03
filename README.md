@@ -1,5 +1,4 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -42,9 +41,12 @@ To create the solid model from given drawing and section the solid model
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/118c7c83-b234-4ade-8da1-2ebe38ad52eb" />
 
 
 ## RESULT:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/948a84ca-ab8b-4e4e-ab90-db85eac6f1db" />
+
 Thus, the cut section for solid model is created.
 
 
